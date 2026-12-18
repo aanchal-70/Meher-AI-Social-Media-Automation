@@ -1,0 +1,177 @@
+{
+  "name": "Meher • One post preview",
+  "flow": [
+    {
+      "id": 1,
+      "module": "util:SetVariables",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "scope": "roundtrip",
+        "variables": [
+          {
+            "name": "post_id",
+            "value": "MEHER-01"
+          },
+          {
+            "name": "photo",
+            "value": "Meher.png"
+          },
+          {
+            "name": "theme",
+            "value": "Small gestures"
+          },
+          {
+            "name": "caption",
+            "value": "Payal toh kab ki bandh gayi thi. Usne haath thodi der aur thaame rakha. 🤍"
+          },
+          {
+            "name": "tags",
+            "value": "#CoupleMoments #Payal #MeherUnsaid"
+          },
+          {
+            "name": "status",
+            "value": "DRAFT"
+          },
+          {
+            "name": "photo_url",
+            "value": ""
+          }
+        ]
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0,
+          "name": "Meher • Sample row"
+        },
+        "interface": [
+          {
+            "name": "post_id",
+            "label": "post_id",
+            "type": "text"
+          },
+          {
+            "name": "photo",
+            "label": "photo",
+            "type": "text"
+          },
+          {
+            "name": "theme",
+            "label": "theme",
+            "type": "text"
+          },
+          {
+            "name": "caption",
+            "label": "caption",
+            "type": "text"
+          },
+          {
+            "name": "tags",
+            "label": "tags",
+            "type": "text"
+          },
+          {
+            "name": "status",
+            "label": "status",
+            "type": "text"
+          },
+          {
+            "name": "photo_url",
+            "label": "photo_url",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "module": "util:SetVariables",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "scope": "roundtrip",
+        "variables": [
+          {
+            "name": "post_text",
+            "value": "{{1.caption}}\n\n{{1.tags}}"
+          },
+          {
+            "name": "asset",
+            "value": "{{1.photo}}"
+          }
+        ]
+      },
+      "metadata": {
+        "designer": {
+          "x": 310,
+          "y": 0,
+          "name": "Format the caption"
+        },
+        "interface": [
+          {
+            "name": "post_text",
+            "label": "post_text",
+            "type": "text"
+          },
+          {
+            "name": "asset",
+            "label": "asset",
+            "type": "text"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "module": "util:SetVariables",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "scope": "roundtrip",
+        "variables": [
+          {
+            "name": "review",
+            "value": "{{1.post_id}} | {{1.status}}\n{{2.asset}}\n\n{{2.post_text}}"
+          },
+          {
+            "name": "result",
+            "value": "PREVIEW ONLY"
+          }
+        ]
+      },
+      "metadata": {
+        "designer": {
+          "x": 620,
+          "y": 0,
+          "name": "Preview only"
+        },
+        "interface": [
+          {
+            "name": "review",
+            "label": "review",
+            "type": "text"
+          },
+          {
+            "name": "result",
+            "label": "result",
+            "type": "text"
+          }
+        ]
+      }
+    }
+  ],
+  "metadata": {
+    "version": 1,
+    "instant": false,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "sequential": false
+    },
+    "designer": {
+      "orphans": []
+    }
+  }
+}
