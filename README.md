@@ -38,6 +38,6 @@ The first command prints the preview, accepts one approval and blocks a second. 
 
 ## Scope
 
-The live workflow uses Make, Apps Script, OpenAI, Cloudflare Workers AI, Cloudinary, Google Drive, Telegram and Buffer. This public case study includes a preview prototype and illustrative code. The private production scenarios, connections, account data and execution logs are excluded. The offline simulation is separate from the live Make workflow. Approval confirms a review decision. A Buffer draft still requires scheduling or publishing.
+The live workflow uses Make, Apps Script, OpenAI, Cloudflare Workers AI, Cloudinary, Google Drive, Telegram and Buffer. 
 
-For the optional scheduler, set the Apps Script property MEHER_WEBHOOK_URL to your own private Make webhook. Run installDailyTrigger once and review the requested permissions. It targets approximately 9 AM India time. Running generateMeherPost sends a real request to the configured webhook and can consume service credits. Keep the scheduler disabled for offline testing.
+It targets approximately 9 AM India time. Running generateMeherPost sends a real request to the configured webhook and can consume service credits. 
